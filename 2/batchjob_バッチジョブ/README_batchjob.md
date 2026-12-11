@@ -78,5 +78,5 @@ date >> batch_1_out.txt
 `scancel [job ID]` コマンドで削除したい自分のジョブをジョブIDで指定して削除を実行する
 
 **job IDの取得方法**
-- squeueコマンドでジョブを投入した時に得られる数字： `Submitted batch job [ここがID]`
+- sbatchコマンドでジョブを投入した時に得られる数字： `Submitted batch job [ここがID]`
 - `squeue --me`と入力した際に得られる`JOBID`
