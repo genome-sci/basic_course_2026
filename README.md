@@ -7,7 +7,7 @@
 12:40～12:45　講習会冒頭挨拶 <br>
 12:45～14:10　[1. 遺伝研スパコンの利用方法、UNIX基本コマンド](https://github.com/genome-sci/basic_course_2026/tree/main/1)　講師: 遺伝研　森宙史<br>
 14:10～14:20　休憩<br>
-14:20～15:40　2. シェルスクリプト＆バッチジョブ　講師: 遺伝研　飯塚朋代<br>
+14:20～15:40　[2. シェルスクリプト＆バッチジョブ](https://github.com/genome-sci/basic_course_2026/tree/main/2)　講師: 遺伝研　飯塚朋代<br>
 15:40～15:50　休憩<br>
 15:50～16:30　[3. スパコン上での解析環境の構築](https://github.com/genome-sci/basic_course_2026/blob/main/3/2026_%E8%A7%A3%E6%9E%90%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89.pdf)　講師: 遺伝研　望月孝子<br>
 16:30～17:00　質疑応答
